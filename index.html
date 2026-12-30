@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>MidKnight The Young Pawn</title>
+<meta name="description" content="A pixel-art adventure game based on the novel MidKnight: The Young Pawn. For mature readers.">
+<meta property="og:title" content="MidKnight: The Young Pawn">
+<meta property="og:description" content="A pixel-art adventure game based on the novel. For mature readers.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://midknightkil.github.io/MidKnight-The-Young-Pawn/">
+<meta property="og:image" content="https://midknightkil.github.io/MidKnight-The-Young-Pawn/art/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="art/emblem44.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Grenze+Gotisch:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="cv" aria-label="Game view"></canvas>
+<div id="hud" hidden>
+  <div id="left"><div id="bark" hidden role="status"></div><div id="goal" role="status"></div><div id="side" role="status" hidden></div><div id="hearts" aria-label="Health"></div><div id="et" aria-label="Eternium chunks"><i class="gem"></i><b>0</b></div></div>
+  <button id="menu" aria-label="Open menu">Menu</button>
+</div>
+<div id="boss" hidden></div>
+<div id="stick" hidden><i></i></div>
+<button id="pow" class="rd" hidden>Bolt</button>
+<button id="bst" class="rd" hidden>Burst</button>
+<button id="dash" class="rd" hidden>Dash</button>
+<button id="hvy" class="rd" hidden>Heavy</button>
+<button id="act" class="rd" hidden>Look</button>
+<div id="dlg" hidden role="dialog" aria-live="polite">
+  <canvas id="face" width="40" height="40"></canvas>
+  <button id="prev" hidden>Back</button><div id="dt"><b id="who"></b><p id="txt"></p><div id="ch"></div></div>
+</div>
+<div id="title">
+  <h1><img id="cover" src="art/cover.jpg" alt="MidKnight: The Young Pawn"></h1>
+  <div class="go">
+    <button id="cont">Start Chapter 1</button>
+    <button id="ngp" hidden>New Game +</button>
+    <button id="pro">Play the prologue first</button>
+    <button id="chs">Chapters</button>
+    <button id="upg">Upgrades</button>
+    <div id="tot" class="tally" aria-label="Found so far"></div>
+    <p>Move with the wheel at the bottom right. The round buttons on the left talk and attack. Dash is with them, just above Light, and tapping the wheel twice, or swiping it twice the same way, dashes too. On a keyboard: arrows, Space for light, F for heavy, Shift, X and C.</p>
+    <p class="mature">For mature readers: strong language, graphic violence and death.</p>
+  </div>
+</div>
+<div id="panel" hidden></div>
+<div id="fade"></div>
+<script src="art.js"></script>
+<script src="sound.js"></script>
+<script src="world.js"></script>
+<script src="story.js"></script>
+<script src="quests.js"></script>
+<script src="game.js"></script>
+</body></html>
